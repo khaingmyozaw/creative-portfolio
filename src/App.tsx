@@ -14,7 +14,7 @@ import {
 } from 'lucide-react'
 
 const metrics = [
-  { value: '8+', label: 'Years shipping product' },
+  { value: '3+', label: 'Years shipping product' },
   { value: '24', label: 'Launches across SaaS and e-commerce' },
   { value: '99%', label: 'Accessibility score target' },
 ]
@@ -170,7 +170,7 @@ function App() {
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.15, duration: 0.6 }}
-                className="pointer-events-auto flex max-w-[28rem] flex-col justify-between self-start p-6 lg:mt-2 lg:min-h-[520px]"
+                className="pointer-events-none flex max-w-[28rem] flex-col justify-between self-start p-6 lg:mt-2 lg:min-h-[520px]"
               >
                 <div>
                   <div className="inline-flex items-center gap-2 bg-violet-300/80 px-3 py-2 font-mono text-[10px] uppercase tracking-[0.35em] text-slate-950 shadow-[0_10px_30px_rgba(196,181,253,0.3)]">
@@ -181,8 +181,8 @@ function App() {
                     Developer and creative technologist
                   </p>
                   <h1 className="mt-6 font-['Space_Grotesk'] text-5xl font-semibold uppercase leading-[0.88] tracking-[-0.06em] text-white sm:text-6xl lg:text-7xl">
-                    Creative
-                    <span className="block">Developer</span>
+                    Zembi
+                    {/* <span className="block">Mindset</span> */}
                   </h1>
                   <p className="mt-8 max-w-xs text-sm leading-7 text-white/72 sm:text-base">
                     I build dark, high-clarity digital experiences for founders and teams who want products to feel memorable, fast, and intentional.
@@ -211,7 +211,7 @@ function App() {
                 initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.35, duration: 0.6 }}
-                className="pointer-events-auto flex max-w-[24rem] flex-col justify-between justify-self-start p-6 lg:mt-10 lg:justify-self-end"
+                className="pointer-events-none flex max-w-[24rem] flex-col justify-between justify-self-start p-6 lg:mt-10 lg:justify-self-end"
               >
                 <div className="space-y-8">
                   <div>
@@ -219,7 +219,7 @@ function App() {
                       Current role
                     </p>
                     <h2 className="mt-4 max-w-[14rem] font-['Space_Grotesk'] text-2xl leading-[1.2] text-white sm:text-3xl">
-                      Senior frontend engineer with a design-led mindset.
+                      Web Developer With Creative Mindset.
                     </h2>
                   </div>
 
@@ -253,7 +253,7 @@ function App() {
             <div className="flex flex-wrap gap-3">
               <a
                 href="#work"
-                className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-slate-200"
+                className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
               >
                 View projects
                 <ArrowUpRight className="h-4 w-4" />
@@ -284,152 +284,162 @@ function App() {
         </motion.div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 pb-24 sm:px-8 lg:px-12">
-        <div className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr]">
-          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8 backdrop-blur-sm">
-            <p className="text-sm uppercase tracking-[0.35em] text-slate-400">About</p>
-            <h3 className="mt-4 font-['Space_Grotesk'] text-3xl font-semibold text-white">
-              I build portfolios, product surfaces, and web experiences that feel deliberate from first impression to final interaction.
-            </h3>
-          </div>
-
-          <div className="grid gap-4 sm:grid-cols-3">
-            {capabilities.map(({ title, description, icon: Icon }) => (
-              <div
-                key={title}
-                className="rounded-[2rem] border border-white/10 bg-[#0a1120]/85 p-6"
-              >
-                <Icon className="h-6 w-6 text-teal-300" />
-                <h4 className="mt-6 font-['Space_Grotesk'] text-xl font-semibold text-white">
-                  {title}
-                </h4>
-                <p className="mt-3 text-sm leading-7 text-slate-300">{description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="work" className="mx-auto max-w-7xl px-6 pb-24 sm:px-8 lg:px-12">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <p className="text-sm uppercase tracking-[0.35em] text-slate-400">Selected work</p>
-            <h3 className="mt-3 font-['Space_Grotesk'] text-4xl font-semibold text-white">
-              Projects with measurable product outcomes.
-            </h3>
-          </div>
-          <p className="max-w-xl text-sm leading-7 text-slate-300">
-            Equal attention goes into structure, storytelling, responsiveness, and the decisions that make a product feel distinct rather than generic.
-          </p>
-        </div>
-
-        <div className="mt-8 grid gap-4 lg:grid-cols-3">
-          {projects.map((project) => (
-            <article
-              key={project.title}
-              className="group rounded-[2rem] border border-white/10 bg-white/5 p-6 transition hover:-translate-y-1 hover:border-teal-300/20 hover:bg-white/[0.07]"
-            >
-              <div className="flex items-center justify-between gap-3">
-                <p className="font-['Space_Grotesk'] text-2xl font-semibold text-white">
-                  {project.title}
-                </p>
-                <ArrowUpRight className="h-5 w-5 text-slate-500 transition group-hover:text-teal-300" />
-              </div>
-              <p className="mt-4 text-sm leading-7 text-slate-300">{project.summary}</p>
-              <div className="mt-8 flex items-center justify-between gap-4 border-t border-white/10 pt-5">
-                <span className="rounded-full bg-teal-300/10 px-3 py-1 text-sm text-teal-100">
-                  {project.impact}
-                </span>
-                <span className="text-right text-xs uppercase tracking-[0.22em] text-slate-500">
-                  {project.stack}
-                </span>
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="mx-auto grid max-w-7xl gap-8 px-6 pb-24 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:px-12">
-        <div className="rounded-[2rem] border border-white/10 bg-[#0a1120]/85 p-8">
-          <p className="text-sm uppercase tracking-[0.35em] text-slate-400">Experience</p>
-          <div className="mt-8 space-y-6">
-            {timeline.map((entry) => (
-              <div key={entry.period} className="border-l border-white/10 pl-5">
-                <p className="font-mono text-xs uppercase tracking-[0.28em] text-teal-200/80">
-                  {entry.period}
-                </p>
-                <h4 className="mt-3 font-['Space_Grotesk'] text-2xl font-semibold text-white">
-                  {entry.role}
-                </h4>
-                <p className="mt-1 text-sm uppercase tracking-[0.18em] text-slate-500">
-                  {entry.company}
-                </p>
-                <p className="mt-3 text-sm leading-7 text-slate-300">{entry.details}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="flex flex-col gap-4">
-          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
-            <div className="flex items-center gap-3">
-              <Cpu className="h-5 w-5 text-teal-300" />
-              <p className="text-sm uppercase tracking-[0.35em] text-slate-400">Toolbelt</p>
+      <section id="about" className="border-t border-white/10 bg-[linear-gradient(180deg,rgba(7,11,24,0.72),rgba(5,8,22,0.9))]">
+        <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12">
+          <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
+            <div className="space-y-5 lg:pr-8">
+              <p className="text-sm uppercase tracking-[0.35em] text-slate-400">About</p>
+              <h3 className="font-['Space_Grotesk'] text-4xl font-semibold leading-tight text-white">
+                I build portfolios, product surfaces, and web experiences that feel deliberate from first impression to final interaction.
+              </h3>
             </div>
-            <div className="mt-6 flex flex-wrap gap-3">
-              {toolbelt.map((tool) => (
-                <span
-                  key={tool}
-                  className="rounded-full border border-white/10 bg-[#0b1224] px-4 py-2 text-sm text-slate-200"
+
+            <div className="grid border border-white/10 sm:grid-cols-3">
+              {capabilities.map(({ title, description, icon: Icon }) => (
+                <div
+                  key={title}
+                  className="border-b border-white/10 p-6 last:border-b-0 sm:border-b-0 sm:border-r sm:last:border-r-0"
                 >
-                  {tool}
-                </span>
+                  <Icon className="h-6 w-6 text-teal-300" />
+                  <h4 className="mt-5 font-['Space_Grotesk'] text-xl font-semibold text-white">
+                    {title}
+                  </h4>
+                  <p className="mt-3 text-sm leading-7 text-slate-300">{description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" className="border-t border-white/10">
+        <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p className="text-sm uppercase tracking-[0.35em] text-slate-400">Selected work</p>
+              <h3 className="mt-3 font-['Space_Grotesk'] text-4xl font-semibold text-white">
+                Projects with measurable product outcomes.
+              </h3>
+            </div>
+            <p className="max-w-xl text-sm leading-7 text-slate-300">
+              Equal attention goes into structure, storytelling, responsiveness, and the decisions that make a product feel distinct rather than generic.
+            </p>
+          </div>
+
+          <div className="mt-10 border border-white/10">
+            <div className="grid lg:grid-cols-3">
+              {projects.map((project) => (
+                <article
+                  key={project.title}
+                  className="group border-b border-white/10 p-6 transition last:border-b-0 lg:border-b-0 lg:border-r lg:last:border-r-0 hover:bg-white/[0.03]"
+                >
+                  <div className="flex items-center justify-between gap-3">
+                    <p className="font-['Space_Grotesk'] text-2xl font-semibold text-white">
+                      {project.title}
+                    </p>
+                    <ArrowUpRight className="h-5 w-5 text-slate-500 transition group-hover:text-teal-300" />
+                  </div>
+                  <p className="mt-4 text-sm leading-7 text-slate-300">{project.summary}</p>
+                  <div className="mt-8 flex items-center justify-between gap-4 border-t border-white/10 pt-5">
+                    <span className="bg-teal-300/10 px-3 py-1 text-sm text-teal-100">
+                      {project.impact}
+                    </span>
+                    <span className="text-right text-xs uppercase tracking-[0.22em] text-slate-500">
+                      {project.stack}
+                    </span>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" className="border-t border-white/10 bg-[linear-gradient(180deg,rgba(6,9,21,0.8),rgba(5,8,22,0.9))]">
+        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-20 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:px-12">
+          <div className="border border-white/10 p-8">
+            <p className="text-sm uppercase tracking-[0.35em] text-slate-400">Experience</p>
+            <div className="mt-8 space-y-6">
+              {timeline.map((entry) => (
+                <div key={entry.period} className="border-l border-white/10 pl-5">
+                  <p className="font-mono text-xs uppercase tracking-[0.28em] text-teal-200/80">
+                    {entry.period}
+                  </p>
+                  <h4 className="mt-3 font-['Space_Grotesk'] text-2xl font-semibold text-white">
+                    {entry.role}
+                  </h4>
+                  <p className="mt-1 text-sm uppercase tracking-[0.18em] text-slate-500">
+                    {entry.company}
+                  </p>
+                  <p className="mt-3 text-sm leading-7 text-slate-300">{entry.details}</p>
+                </div>
               ))}
             </div>
           </div>
 
-          <div className="rounded-[2rem] border border-white/10 bg-[linear-gradient(135deg,rgba(45,212,191,0.16),rgba(15,23,42,0.3),rgba(244,114,182,0.14))] p-8">
-            <div className="flex items-center gap-3">
-              <Blocks className="h-5 w-5 text-white" />
-              <p className="text-sm uppercase tracking-[0.35em] text-slate-200">Approach</p>
+          <div className="flex flex-col gap-6">
+            <div className="border border-white/10 p-8">
+              <div className="flex items-center gap-3">
+                <Cpu className="h-5 w-5 text-teal-300" />
+                <p className="text-sm uppercase tracking-[0.35em] text-slate-400">Toolbelt</p>
+              </div>
+              <div className="mt-6 flex flex-wrap gap-3">
+                {toolbelt.map((tool) => (
+                  <span
+                    key={tool}
+                    className="border border-white/10 bg-[#0b1224]/70 px-4 py-2 text-sm text-slate-200"
+                  >
+                    {tool}
+                  </span>
+                ))}
+              </div>
             </div>
-            <p className="mt-5 text-lg leading-8 text-white">
-              I work best where design ambition meets product pressure. The process is collaborative, direct, and biased toward shipping something that looks exceptional and performs cleanly.
-            </p>
+
+            <div className="border border-white/10 bg-[linear-gradient(135deg,rgba(45,212,191,0.16),rgba(15,23,42,0.3),rgba(244,114,182,0.14))] p-8">
+              <div className="flex items-center gap-3">
+                <Blocks className="h-5 w-5 text-white" />
+                <p className="text-sm uppercase tracking-[0.35em] text-slate-200">Approach</p>
+              </div>
+              <p className="mt-5 text-lg leading-8 text-white">
+                I work best where design ambition meets product pressure. The process is collaborative, direct, and biased toward shipping something that looks exceptional and performs cleanly.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="contact" className="mx-auto max-w-7xl px-6 pb-24 sm:px-8 lg:px-12">
-        <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8 backdrop-blur-sm sm:p-10">
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-            <div className="max-w-2xl">
-              <p className="text-sm uppercase tracking-[0.35em] text-slate-400">Contact</p>
-              <h3 className="mt-3 font-['Space_Grotesk'] text-4xl font-semibold text-white">
-                Need a developer who can shape both the system and the surface?
-              </h3>
-              <p className="mt-4 text-base leading-8 text-slate-300">
-                I help teams launch marketing sites, polished product experiences, internal tools, and interactive portfolio work with a high standard for craft.
-              </p>
-            </div>
+      <section id="contact" className="border-t border-white/10">
+        <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12">
+          <div className="border border-white/10 p-8 sm:p-10">
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+              <div className="max-w-2xl">
+                <p className="text-sm uppercase tracking-[0.35em] text-slate-400">Contact</p>
+                <h3 className="mt-3 font-['Space_Grotesk'] text-4xl font-semibold text-white">
+                  Need a developer who can shape both the system and the surface?
+                </h3>
+                <p className="mt-4 text-base leading-8 text-slate-300">
+                  I help teams launch marketing sites, polished product experiences, internal tools, and interactive portfolio work with a high standard for craft.
+                </p>
+              </div>
 
-            <div className="flex flex-wrap gap-3">
-              <a
-                href="mailto:hello@yourdomain.dev"
-                className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-slate-200"
-              >
-                <Mail className="h-4 w-4" />
-                hello@yourdomain.dev
-              </a>
-              <a
-                href="https://github.com"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
-              >
-                <GitBranch className="h-4 w-4" />
-                GitHub
-              </a>
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href="mailto:hello@yourdomain.dev"
+                  className="inline-flex items-center gap-2 border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+                >
+                  <Mail className="h-4 w-4" />
+                  creatormindsetmm@gmail.com
+                </a>
+                <a
+                  href="https://github.com"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+                >
+                  <GitBranch className="h-4 w-4" />
+                  GitHub
+                </a>
+              </div>
             </div>
           </div>
         </div>
