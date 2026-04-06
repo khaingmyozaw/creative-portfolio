@@ -109,12 +109,12 @@ function App() {
       <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top_left,_rgba(46,212,191,0.14),_transparent_28%),radial-gradient(circle_at_85%_12%,_rgba(244,114,182,0.14),_transparent_22%),linear-gradient(180deg,_#09101f_0%,_#050816_45%,_#02040b_100%)]" />
       <div className="absolute inset-x-0 top-0 -z-10 h-[32rem] bg-[linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:7rem_100%] opacity-20" />
 
-      <section className="mx-auto min-h-screen max-w-7xl px-6 pb-16 pt-8 sm:px-8 lg:px-12 lg:pb-24 lg:pt-10">
+      <section className="min-h-screen pb-16 pt-0 lg:pb-24">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="relative overflow-hidden rounded-[2.4rem] border border-white/10 bg-[linear-gradient(180deg,rgba(6,8,18,0.96),rgba(4,6,15,0.98))] shadow-[0_30px_120px_rgba(0,0,0,0.5)]"
+          className="relative overflow-hidden bg-[linear-gradient(180deg,rgba(6,8,18,0.96),rgba(4,6,15,0.98))]"
         >
           <div className="absolute inset-x-0 bottom-0 h-48 bg-[radial-gradient(circle_at_50%_100%,rgba(255,78,205,0.3),transparent_50%),radial-gradient(circle_at_25%_100%,rgba(151,71,255,0.28),transparent_40%)]" />
           <div className="absolute inset-x-0 top-0 h-px bg-white/10" />
@@ -170,7 +170,7 @@ function App() {
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.15, duration: 0.6 }}
-                className="pointer-events-auto flex max-w-[28rem] flex-col justify-between self-start rounded-3xl border border-white/15 bg-black/30 p-6 backdrop-blur-sm lg:mt-2 lg:min-h-[520px]"
+                className="pointer-events-auto flex max-w-[28rem] flex-col justify-between self-start p-6 lg:mt-2 lg:min-h-[520px]"
               >
                 <div>
                   <div className="inline-flex items-center gap-2 bg-violet-300/80 px-3 py-2 font-mono text-[10px] uppercase tracking-[0.35em] text-slate-950 shadow-[0_10px_30px_rgba(196,181,253,0.3)]">
@@ -211,7 +211,7 @@ function App() {
                 initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.35, duration: 0.6 }}
-                className="pointer-events-auto flex max-w-[24rem] flex-col justify-between justify-self-start rounded-3xl border border-white/12 bg-black/25 p-6 backdrop-blur-sm lg:mt-10 lg:justify-self-end"
+                className="pointer-events-auto flex max-w-[24rem] flex-col justify-between justify-self-start p-6 lg:mt-10 lg:justify-self-end"
               >
                 <div className="space-y-8">
                   <div>
